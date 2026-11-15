@@ -4,8 +4,7 @@ Marvellous Portal - Batch Management System
 Project Type   : Spring Boot Application  
 Database       : MongoDB  
 Language       : Java  
-Author         : Sakshi Pankaj Borhade 
-
+Author         : Shreya Siddharth Sasane
 Description:
 ---------------------------------------------------------------------
 
